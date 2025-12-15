@@ -7,7 +7,6 @@
 - **Servicio**  
 - **Estado de la cita**  
 - **Cita**  
-- **Empleado**  
 ## Entidades de Control y Lógica
 - **Horario**  
 - **Festivos**  
