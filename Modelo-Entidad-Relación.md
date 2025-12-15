@@ -27,7 +27,7 @@
 - **Usuario 1 ─── N Cita**  
 - **Servicio 1 ─── N Cita**  
 - **Estado de cita 1 ─── N Cita**  
-- **Empleado 1 ─── N Cita** (opcional, permite asignar quién atiende)  
+- **Empleado 1 ─── N Cita** 
 - **Horario** y **Festivos** son tablas de configuración, consultadas al crear una cita  
 - **Historial de citas** registra todos los cambios importantes en cada cita
 
