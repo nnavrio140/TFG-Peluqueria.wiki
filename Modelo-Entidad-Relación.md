@@ -1,5 +1,7 @@
 # Modelo de Datos - Peluquería Almáchar
-![modelo]()
+![modelo](
+<img width="484" height="548" alt="Modelo" src="https://github.com/user-attachments/assets/966196de-8ad5-4110-9238-eb4910c97835" />
+)
 
 ## Entidades de Gestión
 - **Usuario**  
