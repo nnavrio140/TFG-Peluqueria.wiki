@@ -1,8 +1,9 @@
 # Modelo de Datos - Peluquería Almáchar
+![modelo]()
+
 ## Entidades de Gestión
 - **Usuario**  
 - **Rol**  
-- **Perfil**  
 - **Servicio**  
 - **Estado de la cita**  
 - **Cita**  
@@ -15,7 +16,6 @@
 ---
 ## Relación de las Tablas
 - **Rol 1 ─── N Usuario**  
-- **Usuario 1 ─── 1 Perfil**  
 - **Usuario 1 ─── N Cita**  
 - **Servicio 1 ─── N Cita**  
 - **Estado de cita 1 ─── N Cita**  
