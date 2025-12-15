@@ -6,13 +6,12 @@
 - **Servicio**  
 - **Estado de la cita**  
 - **Cita**  
+- **Empleado**  
 ## Entidades de Control y Lógica
 - **Horario**  
 - **Festivos**  
 ## Entidades de Histórico
 - **Historial de citas**  
-## Entidades de Personal
-- **Empleado**  
 ---
 ## Relación de las Tablas
 - **Rol 1 ─── N Usuario**  
