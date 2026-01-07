@@ -4,7 +4,7 @@ A continuación se detalla la planificación mensual del desarrollo del proyecto
 
 | Mes | Tareas | Estado |
 | :--- | :--- | :--- |
-| **Enero** | Creación del repositorio en GitHub y organización inicial del proyecto. Definición del modelo de datos (usuarios, citas, servicios, empleados, estados de cita, horarios y festivos). Subida del anteproyecto y comienzo de la documentación. | En proceso |
+| **Enero** | Creación del repositorio en GitHub y organización inicial del proyecto. Definición del modelo de datos (usuarios, citas, servicios, empleados, estados de cita, horarios y festivos). Subida del anteproyecto y comienzo de la documentación. Protocolo Figma | En proceso |
 | **Febrero** | Desarrollo del backend: registro y autenticación de usuarios, gestión de roles, servicios, empleados y horarios. Conexión con la base de datos y centralización de endpoints. | En proceso |
 | **Marzo** | Desarrollo del frontend: pantallas de login, registro y reserva de citas. Conexión del frontend con el backend para obtener y guardar datos. | En proceso |
 | **Abril** | Implementación de la gestión completa de citas: creación, modificación y cancelación. Gestión de estados de las citas, historial de cambios y persistencia de datos. | En proceso |
