@@ -8,10 +8,9 @@
 - **Servicio**  
 - **Estado de la cita**  
 - **Cita**  
+- **Horario** 
 ## Entidades de Control y Lógica
-- **Horario**  
 - **Festivos**  
-
 ## Entidades de Histórico
 - **Historial de citas**  
 ---
