@@ -1,6 +1,5 @@
 # Modelo de Datos - Peluquería Almáchar
-<img width="694" height="535" alt="Modelo" src="https://github.com/user-attachments/assets/57ef9db8-13ab-4655-b71f-4833a758cb9d" />
-
+![TFG-Peluqueria](https://github.com/user-attachments/assets/19c81856-e677-4ab1-9e70-b3e44cdaadef)
 
 ## Entidades de Gestión
 - **Usuario**  
