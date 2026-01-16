@@ -9,4 +9,4 @@ A continuación se detalla la planificación mensual del desarrollo del proyecto
 | **Marzo** | Desarrollo del frontend: pantallas de login, registro y reserva de citas. Conexión del frontend con el backend para obtener y guardar datos. | En proceso |
 | **Abril** | Implementación de la gestión completa de citas: creación, modificación y cancelación. Gestión de estados de las citas, historial de cambios y persistencia de datos. | En proceso |
 | **Mayo** | Elaboración de la documentación final: guía de instalación, manual de usuario (texto y vídeo), documentación técnica, arquitectura del proyecto, escalabilidad, bitácora del proyecto, mejoras futuras y bibliografía. | En proceso |
-| **Ultima Semana** | Revisión final del proyecto, corrección de errores, pruebas y preparación de la presentación para la exposición del proyecto. | En proceso |
+| **Última Semana** | Revisión final del proyecto, corrección de errores, pruebas y preparación de la presentación para la exposición del proyecto. | En proceso |
