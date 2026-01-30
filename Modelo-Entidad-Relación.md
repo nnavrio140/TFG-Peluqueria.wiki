@@ -1,5 +1,5 @@
 # Modelo de Datos - Peluquería Almáchar
-![TFG-Peluqueria](https://github.com/user-attachments/assets/19c81856-e677-4ab1-9e70-b3e44cdaadef)
+![TFG-Peluqueria](https://github.com/user-attachments/assets/788a75d7-36ce-4b43-b6de-8069acc6e93d)
 
 # Sistema de Gestión de Citas para Peluquería
 
