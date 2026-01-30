@@ -47,7 +47,8 @@ Aplico las configuraciones que me sean necesarias para el funcionamiento de la a
 anular una cita que tendrá el usurario. 
 
 #### Festivos
-Defino los días festivos que va a tener la peluquería para que en el calendario salgan los días para sacar cita en rojo  
+Defino los días festivos que va a tener la peluquería para que en el calendario salgan los días para sacar cita en rojo .
+
 ---
 
 ### 🔹 Entidades de Histórico y Control
