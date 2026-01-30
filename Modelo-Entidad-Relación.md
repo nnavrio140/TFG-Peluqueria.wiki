@@ -42,6 +42,12 @@ Se relaciona con un usuario del sistema y permite asignar citas a cada empleado.
 Define los horarios de trabajo de los empleados, indicando los días de la semana y las franjas horarias disponibles.  
 Se utiliza para validar la disponibilidad al momento de crear una cita.
 
+#### Configuración
+Aplico las configuraciones que me sean necesarias para el funcionamiento de la aplicación, en principio el tiempo para 
+anular una cita que tendrá el usurario. 
+
+#### Festivos
+Defino los días festivos que va a tener la peluquería para que en el calendario salgan los días para sacar cita en rojo  
 ---
 
 ### 🔹 Entidades de Histórico y Control
